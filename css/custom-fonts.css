@@ -1,0 +1,21 @@
+@font-face {
+	font-family: 'Protosans-semibold';
+	src: url('../fonts/ProtoSans30.eot');
+	src: url('../fonts/ProtoSans30.eot?#iefix') format('embedded-opentype'),
+		 url('../fonts/ProtoSans30.woff') format('woff'),
+		 url('../fonts/ProtoSans30.ttf') format('truetype'),
+		 url('../fonts/ProtoSans30.svg#ProtoSans30') format('svg');
+	font-style: normal;
+	font-weight: normal;
+}
+
+@font-face {
+	font-family: 'Protosans-regular';
+	src: url('../fonts/ProtoSans20.eot');
+	src: url('../fonts/ProtoSans20.eot?#iefix') format('embedded-opentype'),
+		 url('../fonts/ProtoSans20.woff') format('woff'),
+		 url('../fonts/ProtoSans20.ttf') format('truetype'),
+		 url('../fonts/ProtoSans20.svg#ProtoSans30') format('svg');
+	font-style: normal;
+	font-weight: normal;
+}

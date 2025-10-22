@@ -1,0 +1,2495 @@
+@media only screen and (min-width: 1025px) {
+
+	.person__item--thumb:hover .front {
+		transform: translateX(-100%) rotateY(-90deg);
+		box-shadow: none;
+	}
+
+	.person__item--thumb:hover .back {
+		transform: translateX(0%) rotateY(0deg);
+		box-shadow: 2px -2px #0077C6;
+	}
+
+
+}
+
+
+
+
+
+@media only screen and (max-width: 1670px) {
+
+
+	/* ---------- main nav ---------- */
+
+	.main-nav .content__wrapper .menu-icon {
+		max-width: 70%;
+		position: relative;
+		left: 10.3rem;
+	}
+
+	.main__header .container {
+		max-width: 87%;
+	}
+
+	#main.sub-main .main__inner {
+		max-width: 87%;
+		margin: 0 auto;
+		padding-right: 8rem;
+	}
+
+	#main .main__inner {
+		left: 0;
+		margin: 0;
+	}
+
+	.socials {
+		margin-right: 0;
+		right: 12.3rem;
+		top: 50%;
+		-webkit-transform: translateY(-50%);
+		-ms-transform: translateY(-50%);
+		-o-transform: translateY(-50%);
+		transform: translateY(-50%);
+	}
+
+	.main__footer .socials {
+		-webkit-transform: translateY(0);
+		-ms-transform: translateY(0);
+		-o-transform: translateY(0);
+		transform: translateY(0);
+	}
+
+	.hamb {
+		right: -7px;
+	}
+
+
+
+	/* ---------- typography ---------- */
+
+	h1 {
+		font-size: 7.5rem;
+	}
+
+	h2 {
+		font-size: 7.5rem;
+	}
+	
+	/* ---------- intro ---------- */
+
+	.intro__content--title {
+		margin-bottom: 3rem;
+	}
+
+	.intro .adv-list {
+		margin-bottom: 5rem;
+	}
+
+	.action-list li a {
+		font-size: 3rem;
+		height: 6rem;
+		width: 6rem;
+	}
+
+	.intro .intro__content--image {
+		max-width: 80%;
+		margin: 0 auto;
+	}
+
+	.intro .go-to-wrapper {
+		bottom: 2rem;
+		-webkit-transform: translateX(-50%) scale(0.9);
+		-moz-transform: translateX(-50%) scale(0.9);
+		transform: translateX(-50%) scale(0.9);
+	}
+
+	.intro .adv-list li {
+		margin-right: 4rem;
+	}
+
+
+
+	/* ---------- main menu ---------- */
+
+	.main-nav .content__wrapper .menu-text {
+		font-size: 37rem;
+	}
+
+
+	/* ---------- chain ---------- */
+
+	.chain {
+		margin: 0 auto;
+		max-width: 86%;
+	}
+
+	.chain .chain__info--block .text-title {
+		font-size: 6rem;
+		margin-bottom: 2.8rem;
+	}
+
+
+	/* ---------- dapps ---------- */
+
+	.dapps__image-wrapper {
+		left: 0;
+		max-width: 100%;
+		padding-top: 53.4%;
+	}
+
+
+
+	/* ---------- business-partnerships ---------- */
+
+	.business-partnerships {
+		padding: 6rem 0 14rem;
+	}
+
+	.business-partnerships .section-title {
+		margin-bottom: 4rem;
+	}
+
+	.business-partnerships .divider {
+		margin-bottom: 6rem;
+	}
+
+
+	/* ---------- paper ---------- */
+
+	.white-paper {
+		padding: 9rem 0 20rem;
+	}
+
+
+	/* ---------- roadmap ---------- */
+
+	.roadmap {
+		padding: 3rem 0 8.2rem;
+	}
+
+	.roadmap .section-title {
+		font-size: 6rem;
+		margin-bottom: 2rem;
+	}
+
+	.roadmap .divider {
+		margin-bottom: 2rem;
+	}
+
+	.roadmap .link-list {
+		margin: 3rem 0 0;
+	}
+
+	.roadmap .left-side {
+		font-size: 2.2rem;
+		padding-right: 4rem;
+		line-height: 1.4;
+	}
+
+	.roadmap .right-side {
+		left: 0rem;
+		padding-left: 0rem;
+		padding-right: 1rem;
+	}
+
+	.roadmap .link-list li ul li {
+		margin-bottom: 3rem;
+	}
+
+
+	/* ---------- persons ---------- */
+
+	.person__item .inner-wrapper {
+		max-width: 24rem;
+	}
+
+	.person__item--thumb .back-inner {
+		padding: 0 10%;
+	}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 1499px) {
+
+
+	/* ---------- main nav ---------- */
+
+	.main-nav .content__wrapper .menu-icon {
+		left: 4.3rem;
+		max-width: 76%;
+	}
+
+
+
+	/* ---------- header ---------- */
+
+	.main__header .container {
+		max-width: 94%;
+	}
+
+	.socials {
+		right: 5.8rem;
+	}
+
+
+	/* ---------- main menu ---------- */
+
+	.main-nav .content__wrapper .menu-text {
+		font-size: 35rem;
+	}
+
+	.main-nav .content__wrapper .main-menu .carret {
+		margin-right: 3rem;
+	}
+
+	/* ---------- intro ---------- */
+
+	.intro .intro__content--image {
+		max-width: 84%;
+	}
+
+
+	/* ---------- main ---------- */
+
+	#main.sub-main .main__inner {
+		max-width: 94%;
+		padding-right: 8rem;
+	}
+
+
+	/* ---------- chain ---------- */
+
+	.chain {
+		max-width: 90%;
+		position: relative;
+		left: -3rem;
+	}
+
+	.chain .chain__info--block.text-right .chain__info--block-text {
+		padding-left: 4rem;
+	}
+
+	.chain .chain__info--block.text-left .chain__info--block-text {
+		padding-right: 1rem;
+	}
+
+
+	/* ---------- dapps ---------- */
+
+
+	.dapps__text-wrapper {
+		margin-right: -8rem;
+	}
+
+	.dapps__image-wrapper {
+		margin-left: 8rem;
+		left: 1rem;
+		padding-top: 50.4%;
+	}
+
+
+	/* ---------- force ---------- */
+
+	.phantom-force .persons {
+		left: -0.5rem;
+	}
+
+	.phantom-force .small-title {
+		font-size: 4rem;
+	}
+
+	.phantom-force .sidebar-col-inner {
+		left: 0;
+	}
+
+
+
+
+	/* ---------- team ---------- */
+
+	.team-partners .person__item .inner-wrapper {
+		max-width: 22rem;
+	}
+
+	.person__item--thumb .back-inner {
+		padding: 0 5%;
+	}
+
+
+	/* ---------- business-partnerships ---------- */
+
+	.business-partnerships .business-partnerships-slider .slide .slide-content .text-container {
+		padding: 0 0rem;
+	}
+
+	.business-partnerships .business-partnerships-slider .dots-wrapper {
+		margin-top: 14rem;
+	}
+
+	.business-partnerships .business-partnerships-slider .slide .slide-content .text-container {
+		left: 0rem;
+	}
+
+
+
+	/* ---------- paper ---------- */
+
+	.white-paper .text-wrapper {
+		padding-right: 0rem;
+	}
+
+
+	/* ---------- roadmap ---------- */
+
+	.roadmap .right-side {
+		left: 0rem;
+		padding-left: 0rem;
+		top: 0.5rem;
+	}
+
+	.roadmap .event-item .head .icon {
+		margin-right: 3.2rem;
+		max-width: 5rem;
+	}
+
+	.roadmap .event-item .body {
+		margin-left: 2rem;
+		padding-bottom: 3.5rem;
+		padding-left: 6.3rem;
+		font-size: 2.2rem;
+	}
+
+	.roadmap .event-item .head .date {
+		font-size: 1.6rem;
+	}
+
+	.roadmap .event-item .body .event {
+		font-size: 3.2rem;
+		margin-bottom: 1rem;
+	}
+
+	.roadmap .event-item.not-done .head .icon {
+		max-width: 4.2rem;
+	}
+
+	.roadmap .link-list {
+		margin: 2rem 0 0;
+	}
+
+	.roadmap .link-list li ul li {
+		margin-bottom: 2.5rem;
+	}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 1399px) {
+
+
+	/* ---------- typography ---------- */
+
+	h1 {
+		font-size: 7rem;
+	}
+
+	h2 {
+		font-size: 7rem;
+	}
+
+
+
+	/* ---------- main nav ---------- */
+
+	.main-nav .content__wrapper .menu-icon {
+		left: 4rem;
+	}
+
+	
+	/* ---------- header ---------- */
+
+	.hamb {
+		height: 5rem;
+		width: 5rem;
+	}
+
+	.socials {
+		right: 4.8rem;
+	}
+
+
+
+	/* ---------- intro ---------- */
+
+	.intro__content--title {
+		margin-bottom: 2rem;
+	}
+
+	.intro .adv-list {
+		margin-bottom: 4rem;
+	}
+
+	.action-list li a {
+		font-size: 2.6rem;
+		height: 5.5rem;
+		width: 5.5rem;
+	}
+
+	.intro .adv-list li {
+		margin-right: 3.5rem;
+	}
+
+	.intro .adv-list li i {
+		margin-right: 1.5rem;
+	}
+
+	.socials {
+		top: 16rem;
+		transform: scale(0.85);
+	}
+
+	/* ---------- main menu ---------- */
+
+	.main-nav .content__wrapper .menu-text {
+		font-size: 32rem;
+		top: 7.8rem;
+	}
+
+	.main-nav .content__wrapper .main-menu li a {
+		font-size: 3.6rem;
+	}
+
+	.main-nav .content__wrapper .main-menu li {
+		margin-bottom: 4rem;
+	}
+
+	.main-nav .content__wrapper .telegram-link-list li a {
+		font-size: 2.5rem;
+	}
+
+	.main-nav .content__wrapper .telegram-link-list li a.telegram-link {
+		max-width: 5.5rem;
+	}
+
+	.main-nav .content__wrapper .telegram-link-list li {
+		margin-right: 2.4rem;
+	}
+
+
+	/* ---------- chain ---------- */
+
+	.chain {
+		padding: 10rem 0 3.5rem;
+	}
+
+	.chain .chain__info--block.text-right .chain__info--block-text {
+		padding-left: 3rem;
+	}
+
+	.chain .chain__info--block.text-left .chain__info--block-text {
+		padding-right: 0rem;
+	}
+
+
+	/* ---------- footer ---------- */
+
+	
+	.main__footer .socials {
+		-webkit-transform: scale(1);
+		-ms-transform: scale(1);
+		-o-transform: scale(1);
+		transform: scale(1);
+	}
+
+
+	/* ---------- dapps ---------- */
+
+	.dapps {
+		padding: 6rem 0;
+	}
+
+	.dapps .section-title {
+		margin-bottom: 3rem;
+	}
+
+	.dapps .divider {
+		margin-bottom: 3.8rem;
+	}
+
+	.dapps__text-wrapper .btn {
+		margin-top: 2rem;
+	}
+
+
+	/* ---------- force ---------- */
+
+	.phantom-force {
+		padding: 6rem 0 0rem;
+	}
+
+	.phantom-force .divider {
+		margin-bottom: 4rem;
+	}
+
+	.small-title {
+		font-size: 3.8rem;
+	}
+
+	.phantom-force .small-title {
+		font-size: 3.8rem;
+		margin-bottom: 3.2rem;
+	}
+
+	.phantom-force .sidebar-col-inner {
+		left: 0;
+	}
+
+	.person__item .inner-wrapper {
+		max-width: 23rem;
+	}
+
+	.person__item--thumb {
+		margin-bottom: 2rem;
+	}
+
+	.person__item .person-name {
+		font-size: 2.4rem;
+		margin-bottom: 1rem;
+	}
+
+	.person__item .person-position {
+		font-size: 1.4rem;
+	}
+
+	.phantom-force .persons .person__item {
+		margin-bottom: 5rem;
+	}
+
+	.socials-media li .icon {
+		font-size: 3rem;
+		margin-right: 2.5rem;
+		min-height: 6rem;
+		min-width: 6rem;
+	}
+
+	.socials-media li .text .name {
+		font-size: 2.1rem;
+	}
+
+	.socials-media li .text span {
+		margin-bottom: 0.8rem;
+	}
+
+	.socials-media li {
+		margin-bottom: 4.5rem;
+	}
+
+	.person__item--thumb .back-inner {
+		padding: 0 10%;
+	}
+
+
+	/* ---------- team ---------- */
+
+	.team-partners {
+		padding: 6rem 0 1.3rem;
+	}
+
+	.team-partners .block .person__item {
+		margin-bottom: 5rem;
+	}
+
+
+	/* ---------- business-partnerships ---------- */
+
+	.business-partnerships {
+		padding: 4rem 0 10rem;
+	}
+
+	.business-partnerships .business-partnerships-slider .dots-wrapper {
+		margin-top: 13rem;
+	}
+
+
+	/* ---------- paper ---------- */
+
+	.white-paper {
+		padding: 6rem 0 20rem;
+	}
+
+
+	/* ---------- roadmap ---------- */
+
+	.roadmap {
+		padding: 2rem 0 6rem;
+	}
+
+	.roadmap .section-title {
+		font-size: 5rem;
+		margin-bottom: 1.5rem;
+	}
+
+	.roadmap .divider {
+		margin-bottom: 1.5rem;
+	}
+
+	.roadmap .left-side {
+		font-size: 1.8rem;
+		line-height: 1.3;
+	}
+
+	.roadmap .link-list .link .content .date {
+		font-size: 1rem;
+	}
+
+	.roadmap .link-list .link .content .event {
+		font-size: 1.4rem;
+	}
+
+	.roadmap .event-item .head .icon {
+		margin-right: 2.6rem;
+		max-width: 4.5rem;
+	}
+
+	.roadmap .event-item .head .date {
+		font-size: 1.3rem;
+	}
+
+	.roadmap .event-item .body .event {
+		font-size: 2.8rem;
+		margin-bottom: 0.5rem;
+	}
+
+	.roadmap .event-item .body {
+		font-size: 1.8rem;
+		margin-left: 2rem;
+		padding-bottom: 2.5rem;
+		padding-left: 5rem;
+	}
+
+	.roadmap .event-item .head {
+		margin-bottom: 1.5rem;
+	}
+
+	.roadmap .event-item.not-done .head .icon {
+		max-width: 4rem;
+	}
+
+	.roadmap .event-item.not-done {
+		margin-top: 1.4rem;
+	}
+
+	.roadmap .event-item {
+		padding-right: 2rem;
+	}
+
+	.roadmap .link-list li ul li {
+		margin-bottom: 2.2rem;
+	}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 1299px) {
+
+	.main-nav .content__wrapper .menu-icon {
+		left: 1rem;
+		max-width: 80%;
+	}
+
+	.main__header .container {
+		max-width: 98%;
+	}
+
+	#main.sub-main .main__inner {
+		max-width: 98%;
+		padding-right: 7rem;
+	}
+
+	.socials {
+		right: 2.4rem;
+	}
+
+	#main .main__inner {
+		padding-right: 7rem;
+	}
+
+	.main-nav .content__wrapper .menu-text {
+		font-size: 30rem;
+	}
+
+
+	/* ---------- chain ---------- */
+
+	.chain {
+		max-width: 93%;
+	}
+
+
+	/* ---------- dapps ---------- */
+
+	.dapps__text-wrapper {
+		margin-right: -10rem;
+	}
+
+	.dapps__image-wrapper {
+		padding-top: 50%;
+	}
+
+
+	/* ---------- roadmap ---------- */
+
+	.roadmap .link-list .link .content .event {
+		font-size: 1.3rem;
+	}
+
+
+	/* ---------- force ---------- */
+
+	.person__item .inner-wrapper {
+		max-width: 22rem;
+	}
+
+
+	/* ---------- force ---------- */
+
+	.phantom-force .section-title {
+		margin-bottom: 2.5rem;
+	}
+
+	.phantom-force .divider {
+		margin-bottom: 3rem;
+	}
+
+	.person__item--thumb .back-inner {
+		padding: 0 5%;
+	}
+
+
+	/* ---------- team ---------- */
+
+	.team-partners .person__item {
+		width: 25%;
+	}
+
+	.team-partners .section-title {
+		margin-bottom: 2.5rem;
+	}
+
+	.partners-list .partners-item-text .name {
+		font-size: 2.2rem;
+	}
+
+
+	/* ---------- business-partnerships ---------- */
+
+	.business-partnerships .business-partnerships-slider .dots-wrapper {
+		bottom: 8.5rem;
+	}
+
+	.business-partnerships .business-partnerships-slider .slick-dots li button {
+		height: 1.4rem;
+		width: 1.4rem;
+	}
+
+	.business-partnerships .business-partnerships-slider .slide .slide-content .text-container .btn {
+		margin-top: 1.5rem;
+		position: relative;
+	}
+
+	.business-partnerships .business-partnerships-slider .dots-wrapper {
+		margin-top: 11.5rem;
+	}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 1199px) {
+
+	#ascrail2000,
+	#ascrail2000-hr {
+		display: none !important;
+	}
+
+
+
+	/* ---------- typography ---------- */
+
+	body {
+		font-size: 2.6rem;
+		line-height: 1.3;
+	}
+
+	h1 {
+		font-size: 6rem;
+	}
+
+	h2 {
+		font-size: 6rem;
+	}
+
+	.btn {
+		font-size: 2.2rem;
+		height: 6rem;
+		line-height: 6rem;
+		min-width: 22rem;
+	}
+
+	/* ---------- header ---------- */
+
+	.main__header .container {
+		max-width: 100%;
+	}
+
+	.hamb {
+		right: -15px;
+	}
+
+
+	/* ---------- main menu ---------- */
+
+	.main-nav .content__wrapper .menu-icon {
+		left: 0rem;
+	}
+
+	.main-nav .content__wrapper .menu-text {
+		font-size: 21rem;
+		left: -1.5rem;
+	}
+
+	.socials {
+		top: 50%;
+		-webkit-transform: scale(0.85) translateY(-50%);
+		-moz-transform: scale(0.85) translateY(-50%);
+		transform: scale(0.85) translateY(-50%);
+	}
+
+	.main-nav .content__wrapper .main-menu .carret {
+		margin-right: 2rem;
+		width: 5rem;
+	}
+
+
+	/* ---------- intro ---------- */
+
+	.intro__content--text {
+		padding-left: 2rem;
+	}
+
+	.intro .adv-list li {
+		margin-right: 2.5rem;
+	}
+
+	.action-list li {
+		margin-right: 2.5rem;
+	}
+
+	.intro .adv-list li i {
+		font-size: 1.5rem;
+		margin-right: 1.2rem;
+	}
+
+	.action-list li a {
+		font-size: 2.2rem;
+		height: 4.5rem;
+		width: 4.5rem;
+	}
+
+	.intro .intro__content--image {
+		max-width: 100%;
+	}
+
+	.socials {
+		right: 0.3rem;
+	}
+
+
+	.intro .go-to-wrapper {
+		bottom: 3rem;
+	}
+
+
+	/* ---------- chain ---------- */
+
+	.chain {
+		max-width: 100%;
+		left: 0;
+	}
+
+	.divider {
+		max-width: 13rem;
+	}
+
+	.chain .section-title {
+		margin-bottom: 6rem;
+	}
+
+	.chain .chain__info--block .divider {
+		margin-bottom: 4rem;
+	}
+
+	.chain .chain__info--block .position {
+		font-size: 10.4rem;
+		margin-bottom: 4rem;
+	}
+
+	.chain .chain__info--block .text-title {
+		font-size: 5rem;
+		margin-bottom: 1.8rem;
+	}
+
+	.chain .chain__info--block.text-right .chain__info--block-text .position {
+		left: -0.4rem;
+	}
+
+	.chain .chain__info--block.text-left .chain__info--block-text .position {
+		left: -0.4rem;
+	}
+
+	.chain .chain__info--block.text-right .chain__info--block-text {
+		padding-left: 1rem;
+	}
+
+	.chain .chain__info--block {
+		margin-bottom: 7rem;
+	}
+
+	.chain {
+		padding: 10rem 0 0rem;
+	}
+
+
+	/* ---------- footer ---------- */
+
+	.main__footer .footer-menu li:not(:last-child) {
+		margin-right: 2rem;
+	}
+
+	.main__footer .footer-menu li a {
+		font-size: 1.8rem;
+	}
+
+	.main__footer .socials li:not(:last-child) {
+		margin-right: 2.4rem;
+	}
+
+
+
+	/* ---------- sub main ---------- */
+
+	.sub-main {
+		min-height: calc(100vh - 136px);
+	}
+
+	#main.sub-main .main__inner {
+		max-width: 100%;
+		padding-right: 5.5rem;
+	}
+
+
+
+	/* ---------- dapps ---------- */
+
+	.dapps {
+		padding: 9rem 0;
+	}
+
+	.dapps.animation.animated .divider {
+		max-width: 13rem;
+	}
+
+	.dapps .section-title {
+		margin-bottom: 1rem;
+	}
+
+	.dapps__text-wrapper .btn {
+		margin-top: 1rem;
+	}
+
+
+
+	/* ---------- force ---------- */
+
+	.person__item {
+		width: 33.333333%;
+	}
+
+	.small-title {
+		font-size: 3rem;
+	}
+
+	.phantom-force .small-title {
+		font-size: 3rem;
+		margin-bottom: 2.5rem;
+	}
+
+	.socials-media li .icon {
+		font-size: 2.4rem;
+		margin-right: 2rem;
+		min-height: 5rem;
+		min-width: 5rem;
+	}
+
+	.socials-media li {
+		margin-bottom: 3.8rem;
+	}
+
+	.socials-media li .text {
+		font-size: 1.4rem;
+	}
+
+	.socials-media li .text .name {
+		font-size: 1.8rem;
+	}
+
+	.phantom-force .persons .person__item {
+		margin-bottom: 4.5rem;
+	}
+
+	.phantom-force .persons {
+		left: -1.5rem;
+	}
+
+
+
+	/* ---------- team ---------- */
+
+	.team-partners .person__item .inner-wrapper {
+		max-width: 22rem;
+	}
+
+	.team-partners .block .person__item {
+		margin-bottom: 4.5rem;
+	}
+
+	.partners-list li {
+		margin-bottom: 5rem;
+		width: 33.333333%;
+	}
+
+	.partners-list .partners-item-icon-wrapper {
+		margin-bottom: 2.5rem;
+	}
+
+
+	/* ---------- business-partnerships ---------- */
+
+
+	.business-partnerships .business-partnerships-slider .slide .slide-content .text-container {
+		left: 0;
+		font-size: 2.2rem;
+	}
+
+	.business-partnerships .business-partnerships-slider .slide .slide-content .text-container .title {
+		font-size: 3.5rem;
+		margin-bottom: 1.2rem;
+	}
+
+
+	/* ---------- paper ---------- */
+
+	.white-paper .languages .language-box {
+		height: 6rem;
+	}
+
+	.white-paper .languages .language-box .languages-list {
+		font-size: 2.2rem;
+		line-height: 1.6;
+	}
+
+	.white-paper .languages .language-box .current-language {
+		font-size: 2.2rem;
+		line-height: 6rem;
+	}
+
+
+	/* ---------- roadmap ---------- */
+
+	.roadmap {
+		padding: 5rem 0 1rem;
+	}
+
+	.roadmap .section-title {
+		margin-bottom: 2rem;
+	}
+
+	.roadmap .divider {
+		margin-bottom: 2.5rem;
+	}
+
+	.roadmap .link-list {
+		margin: 3rem 0 0;
+	}
+
+	.roadmap .left-side {
+		padding-right: 0rem;
+		margin-right: -4rem;
+	}
+
+	.roadmap .link-list .link {
+		padding-left: 4rem;
+	}
+
+	.roadmap .link-list .link .content .event {
+		font-size: 1.3rem;
+	}
+
+	.roadmap .right-side {
+		left: 3rem;
+	}
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 992px) {
+
+
+	body {
+		font-size: 2.2rem;
+		line-height: 1.2;
+	}
+
+	h1 {
+		font-size: 5rem;
+	}
+
+	h2 {
+		font-size: 5rem;
+	}
+
+
+	/* ---------- main menu ---------- */
+
+	.main-nav .content__wrapper .menu-text {
+		font-size: 16rem;
+		left: -1rem;
+	}
+
+	.main-nav .content__wrapper .main-menu li a {
+		font-size: 3rem;
+	}
+
+	.main-nav .content__wrapper .telegram-link-list {
+		top: 0.6rem;
+	}
+
+	.main-nav .content__wrapper .telegram-link-list li {
+		margin-right: 1.8rem;
+	}
+
+	.main-nav .content__wrapper .telegram-link-list li a {
+		font-size: 2rem;
+	}
+
+	.main-nav .content__wrapper .telegram-link-list li a.telegram-link {
+		max-width: 4.5rem;
+	}
+
+
+	/* ---------- intro ---------- */
+
+	.intro__content {
+		top: 48%;
+	}
+
+	.intro .intro__content--image {
+		margin: 0 auto 3rem;
+		max-width: 60%;
+	}
+
+	.intro__content--text {
+		padding-left: 0;
+		text-align: center;
+	}
+
+	.intro .adv-list {
+		-webkit-box-pack: center;
+    -webkit-justify-content: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+		margin-bottom: 4rem;
+	}
+
+	.action-list li {
+		margin: 0 1.25rem;
+	}
+
+	.main-nav .content__wrapper .action-list li {
+		margin: 0 2.5rem 0 0;
+	}
+
+	.main-nav .content__wrapper .main-menu .carret {
+		margin-right: 1.5rem;
+		width: 4rem;
+	}
+
+
+
+	/* ---------- chain ---------- */
+
+	.divider {
+		max-width: 10rem;
+		height: 0.3rem;
+	}
+
+	.chain {
+		padding: 8rem 0 0rem;
+	}
+
+	.chain .chain__info--block {
+		margin-bottom: 6rem;
+	}
+
+	.chain .chain__info--block .divider {
+		margin-bottom: 2rem;
+	}
+
+	.chain .chain__info--block .position {
+		font-size: 8rem;
+		margin-bottom: 2.5rem;
+	}
+
+	.chain .chain__info--block .text-title {
+		font-size: 3.8rem;
+		margin-bottom: 0.8rem;
+	}
+
+	.chain .chain__info--block.text-right .chain__info--block-text {
+		padding-left: 0;
+	}
+
+
+
+	/* ---------- footer ---------- */
+
+	.main__footer .socials {
+		-webkit-transform: scale(0.9);
+		-moz-transform: scale(0.9);
+		transform: scale(0.9);
+		transform-origin: left center 0;
+	}
+
+	.main__footer .footer-logo .logo-icon {
+		margin-right: 1rem;
+	}
+
+	.main__footer .footer-logo .text {
+		font-size: 2.2rem;
+	}
+
+	.main__footer .dev-info {
+		font-size: 1.4rem;
+	}
+
+	.main__footer .dev-info .uix-link {
+		max-width: 3rem;
+		top: 0.2rem;
+	}
+
+	.main__footer .footer-menu li a {
+		font-size: 1.3rem;
+	}
+
+	.main__footer .copy {
+		font-size: 1.3rem;
+	}
+
+
+	/* ---------- sub main ---------- */
+
+	.sub-main {
+		min-height: calc(100vh - 129px);
+	}
+
+
+	/* ---------- dapps ---------- */
+
+	.dapps__image-wrapper {
+		left: 0;
+		margin-left: 0rem;
+		padding-top: 56%;
+	}
+
+	.dapps__text-wrapper {
+		margin-right: 0;
+		margin-bottom: 5rem;
+	}
+
+
+	/* ---------- force ---------- */
+
+	.person__item {
+		width: 50%;
+	}
+
+	.phantom-force .persons {
+		left: -2.5rem;
+	}
+
+	.phantom-force .sidebar-col-inner {
+		margin-left: -3rem;
+	}
+
+
+	/* ---------- team ---------- */
+
+	.team-partners .person__item {
+		width: 50%;
+	}
+
+	.team-partners .person__item .inner-wrapper {
+		max-width: 25rem;
+	}
+
+
+	/* ---------- business-partnerships ---------- */
+
+
+	.business-partnerships .business-partnerships-slider .slide .slide-content .images-container {
+		margin: 0 auto 3rem;
+		max-width: 58rem;
+		padding-top: 53%;
+	}
+
+	.business-partnerships .business-partnerships-slider .dots-wrapper {
+		bottom: 0;
+		margin-top: 0;
+		max-width: 100%;
+		top: auto;
+		width: 100%;
+	}
+
+	.business-partnerships .business-partnerships-slider .dots-wrapper div {
+		max-width: 100%;
+		position: relative;
+		width: 100%;
+	}
+
+	.business-partnerships-slider {
+		padding-bottom: 7rem;
+	}
+
+	.business-partnerships .business-partnerships-slider .slide .slide-content .text-container {
+		text-align: center;
+	}
+
+	.white-paper .image-wrapper {
+		margin: 0 auto 4rem;
+		max-width: 50rem;
+	}
+
+	.white-paper .text-wrapper {
+		text-align: center;
+	}
+
+	.white-paper .text-wrapper .divider {
+		margin: 0 auto 5.5rem;
+	}
+
+	.white-paper .section-title {
+		margin-bottom: 4rem;
+	}
+
+	.white-paper .text-wrapper .divider {
+		margin: 0 auto 4.5rem;
+	}
+
+
+	/* ---------- roadmap ---------- */
+
+	.roadmap {
+		height: auto !important;
+	}
+
+	.roadmap .link-list {
+		display: none;
+	}
+
+	.roadmap .left-side {
+		margin-right: 0;
+		margin-bottom: 5rem;
+		font-size: 2.6rem;
+	}
+
+	.roadmap > .container {
+		height: auto;
+	}
+
+	.roadmap > .container > .row {
+		height: auto;
+	}
+
+	.roadmap > .container > .row > div[class^="col"] {
+		height: auto;
+	}
+
+	.roadmap .right-side {
+		overflow: auto !important;
+		top: 0;
+	}
+
+	.roadmap .event-item {
+		padding-right: 0;
+	}
+
+	.roadmap .event-item .head {
+		margin-bottom: 2rem;
+	}
+
+	.roadmap .event-item .body {
+		font-size: 2.6rem;
+		margin-left: 2.8rem;
+		padding-bottom: 3.5rem;
+		padding-left: 10.3rem;
+	}
+
+	.roadmap .event-item .body .event {
+		font-size: 4rem;
+		margin-bottom: 1.5rem;
+	}
+
+	.roadmap .event-item .head .icon {
+		margin-right: 6.2rem;
+		max-width: 7rem;
+	}
+
+	.roadmap .event-item .head .date {
+		font-size: 2rem;
+	}
+
+	.roadmap .event-item.not-done .head .icon {
+		max-width: 6rem;
+		margin-right: 7.2rem;
+	}
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 767px) {
+
+	/* ---------- intro ---------- */
+
+
+	.intro__content .col-xs-6 {
+		-webkit-box-flex: 0;
+    -webkit-flex: 0 0 100%;
+        -ms-flex: 0 0 100%;
+            flex: 0 0 100%;
+		max-width: 100%;
+	}
+
+
+	/* ---------- main menu ---------- */
+
+	.main-nav .content__wrapper .menu-icon {
+		max-width: 8rem;
+		margin:  0 0 4rem;
+	}
+
+	.main-nav .content__wrapper .telegram-link-list {
+		display: none;
+	}
+
+	.main-nav .content__wrapper .telegram-link-list.mobile {
+		display: -webkit-inline-box;
+    display: -webkit-inline-flex;
+    display: -ms-inline-flexbox;
+    display: inline-flex;
+    margin-bottom: 5rem;
+	}
+
+	.main-nav .content__wrapper .menu-text {
+		font-size: 13rem;
+		left: -1rem;
+		margin-bottom: 5rem;
+		top: 0;
+	}
+
+	.main-nav .content__wrapper .telegram-link-list li {
+		margin: 0 0.9rem;
+	}
+
+	.main-nav .content__wrapper .main-menu {
+		margin: 0 0 5rem;
+	}
+
+	.main-nav .content__wrapper .main-menu li a {
+		font-size: 2.5rem;
+	}
+
+	.main-nav .content__wrapper .main-menu .carret {
+		display: none;
+	}
+
+
+	/* ---------- chain ---------- */
+
+	.chain .chain__info--block {
+		margin-bottom: 6rem;
+	}
+
+	.chain .chain__info--block-image {
+		margin: 0 auto 4rem;
+		max-width: 54rem;
+	}
+
+	.chain .chain__info--block-text {
+		max-width: 54rem;
+		margin: 0 auto;
+		text-align: center;
+	}
+
+	.chain .chain__info--block .divider {
+		margin: 0 auto 2rem;
+	}
+
+	.chain .chain__info--block .image-map-3 {
+		left: 0;
+		margin: 0 auto;
+	}
+
+	.chain .chain__info--block .image-map-4 {
+		left: 0;
+	}
+
+
+	/* ---------- footer ---------- */
+
+	.main__footer .footer-menu li:not(:last-child) {
+		margin-right: 1.5rem;
+	}
+
+
+
+	/* ---------- force ---------- */
+
+	.phantom-force .sidebar-col-inner {
+		margin-left: 0;
+		margin-right: 0;
+		margin-bottom: 2rem;
+	}
+
+	.phantom-force .sidebar-col {
+		padding: 0 15px;
+	}
+
+	.socials-media {
+		display: -webkit-box;
+		display: -ms-flexbox;
+		display: flex;
+		-ms-flex-wrap: wrap;
+		flex-wrap: wrap;
+	}
+
+	.socials-media li {
+		width: 33.3333%;
+	}
+
+	.phantom-force .persons {
+		left: 0;
+	}
+	
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 719px) {
+
+
+	/* ---------- typography ---------- */
+
+	h1 {
+		font-size: 5.5rem;
+	}
+
+	h2 {
+		font-size: 4rem;
+	}
+
+
+
+	/* ---------- main nav ---------- */
+
+	.main-nav .content__wrapper .menu-icon {
+		margin:  0 auto 4rem;
+	}
+
+
+	/* ---------- intro ---------- */
+
+
+	.intro__content .col-xs-6 {
+		-webkit-box-flex: 0;
+    -webkit-flex: 0 0 50%;
+        -ms-flex: 0 0 50%;
+            flex: 0 0 50%;
+		max-width: 50%;
+	}
+
+	.intro {
+		height: 95vh;
+	}
+
+	.intro__content {
+		top: 45%;
+	}
+
+
+	.intro .intro__content--image {
+		margin: 0 auto;
+		max-width: 90%;
+	}
+
+
+	.intro__content--title {
+		font-size: 3rem;
+		margin-bottom: 1rem;
+		line-height: 1;
+	}
+
+	.intro__content--text {
+		padding-left: 0;
+		text-align: left;
+	}
+
+	.intro .adv-list {
+		margin-bottom: 2.5rem;
+		-webkit-box-pack: start;
+    -webkit-justify-content: flex-start;
+        -ms-flex-pack: start;
+            justify-content: flex-start;
+	}
+
+	.intro .adv-list li {
+		font-size: 1.2rem;
+	}
+
+	.action-list li {
+		margin: 0 2.5rem 0 0;
+	}
+
+	.intro .go-to-wrapper {
+		bottom: 0;
+		-webkit-transform: translateX(-50%) scale(0.6);
+		-moz-transform: translateX(-50%) scale(0.6);
+		transform: translateX(-50%) scale(0.6);
+		display: none;
+	}
+
+
+
+	.socials {
+		display: none;
+	}
+
+
+	/* ---------- main nav ---------- */
+
+	.main-nav .content__wrapper {
+		bottom: 0;
+		overflow-y: auto;
+		position: absolute;
+		top: 0;
+		-webkit-transform: translateY(0px);
+		-moz-transform: translateY(0px);
+		transform: translateY(0px);
+		margin-top: 6.5rem;
+		text-align: center;
+	}
+
+	.main-nav .content__wrapper .menu-text {
+		left: 0;
+	}
+
+	.main-nav .content__wrapper .action-list {
+		margin-bottom: 5rem;
+	}
+
+	.main-nav .content__wrapper .action-list li {
+		margin: 0 1.25rem;
+	}
+
+
+	/* ---------- main ---------- */
+
+	#main .main__inner {
+		padding-right: 0;
+	}
+
+
+	/* ---------- chain ---------- */
+
+	.chain {
+		padding: 4rem 0 0rem;
+	}
+
+	.chain .section-title {
+		margin-bottom: 4rem;
+		text-align: center;
+	}
+
+	.chain .chain__info--block {
+		margin: 0 auto 6rem;
+		max-width: 40rem;
+	}
+
+	.chain .chain__info--block .text-title {
+		font-size: 3.4rem;
+	}
+
+
+	/* ---------- footer ---------- */
+
+	.main__footer .top {
+		padding: 5rem 0;
+	}
+
+	.main__footer .top__content {
+		-webkit-box-align: center;
+    -webkit-align-items: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -webkit-flex-direction: column;
+        -ms-flex-direction: column;
+            flex-direction: column;
+    -webkit-box-pack: center;
+    -webkit-justify-content: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+	}
+
+	.main__footer .socials {
+		-webkit-box-ordinal-group: 2;
+		-webkit-order: 1;
+		-ms-flex-order: 1;
+		order: 1;
+		-webkit-transform: scale(1);
+		-ms-transform: scale(1);
+		-o-transform: scale(1);
+		transform: scale(1);
+		margin-bottom: 3rem;
+	}
+
+	.main__footer .footer-logo {
+		max-width: 16rem;
+		-webkit-box-ordinal-group: 1;
+		-webkit-order: 0;
+		-ms-flex-order: 0;
+		order: 0;
+		margin-bottom: 3rem;
+	}
+
+	.main__footer .dev-info {
+		-webkit-box-ordinal-group: 3;
+		-webkit-order: 2;
+		-ms-flex-order: 2;
+		order: 2;
+	}
+
+
+	.main__footer .bottom__content {
+		-webkit-box-align: center;
+		-webkit-align-items: center;
+		-ms-flex-align: center;
+		align-items: center;
+		-webkit-box-orient: vertical;
+		-webkit-box-direction: normal;
+		-webkit-flex-direction: column;
+		-ms-flex-direction: column;
+		flex-direction: column;
+		-webkit-box-pack: center;
+		-webkit-justify-content: center;
+		-ms-flex-pack: center;
+		justify-content: center;
+	}
+
+	.main__footer .footer-menu {
+		display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+		-webkit-align-items: center;
+		-ms-flex-align: center;
+		align-items: center;
+		-webkit-box-orient: vertical;
+		-webkit-box-direction: normal;
+		-webkit-flex-direction: column;
+		-ms-flex-direction: column;
+		flex-direction: column;
+		-webkit-box-pack: center;
+		-webkit-justify-content: center;
+		-ms-flex-pack: center;
+		justify-content: center;
+		margin-bottom: 4rem;
+	}
+
+	.main__footer .footer-logo {
+		max-width: 14rem;
+	}
+
+
+	.main__footer .footer-menu li:not(:last-child) {
+		margin-right: 0;
+		margin-bottom: 3rem;
+	}
+
+	.main__footer .footer-menu li a {
+		font-size: 2rem;
+	}
+
+	.main__footer .copy {
+		font-size: 1.6rem;
+	}
+
+	.main__footer .bottom {
+		padding: 6rem 0;
+	}
+
+
+	/* ---------- dapps ---------- */
+
+	#main.sub-main .main__inner {
+		padding-right: 0;
+	}
+
+	.dapps {
+		padding: 3rem 0 4rem;
+	}
+
+
+
+	/* ---------- roadmap ---------- */
+
+	.roadmap .right-side {
+		left: 0;
+	}
+
+
+	/* ---------- force ---------- */
+
+	.phantom-force {
+		padding: 3rem 0 0rem;
+	}
+
+
+	/* ---------- team ---------- */
+
+	.team-partners {
+		padding: 3rem 0 1.3rem;
+	}
+	
+
+	/* ---------- business-partnerships ---------- */
+
+	.business-partnerships {
+		padding: 3rem 0 10rem;
+	}
+
+	.business-partnerships .section-title {
+		margin-bottom: 2.5rem;
+	}
+
+	.business-partnerships .divider {
+		margin-bottom: 4rem;
+	}
+
+
+	/* ---------- paper ---------- */
+
+	.white-paper .image-wrapper {
+		max-width: 34rem;
+	}
+
+	.white-paper {
+		padding: 2rem 0 15rem;
+	}
+
+	.white-paper .section-title {
+		margin-bottom: 2.5rem;
+	}
+
+	.white-paper .text-wrapper .divider {
+		margin: 0 auto 3rem;
+	}
+
+
+	
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 599px) {
+
+
+	/* ---------- main nav ---------- */
+
+	.main-nav .content__wrapper .menu-icon {
+		margin: 0 auto 3rem;
+	}
+
+	.main-nav .content__wrapper .main-menu li {
+		margin-bottom: 3rem;
+	}
+
+	.main-nav .content__wrapper .main-menu {
+		margin: 0 0 4rem;
+	}
+
+
+	/* ---------- intro ---------- */
+
+
+	.intro__content .col-xs-6 {
+		-webkit-box-flex: 0;
+    -webkit-flex: 0 0 100%;
+        -ms-flex: 0 0 100%;
+            flex: 0 0 100%;
+		max-width: 100%;
+	}
+
+	.intro {
+		height: auto;
+	}
+
+	.intro .go-to-wrapper {
+		display: none;
+	}
+
+	.intro__content {
+		padding: 10rem 0 7rem;
+		position: relative;
+		top: 0;
+		-webkit-transform: translateY(0px);
+		-moz-transform: translateY(0px);
+		transform: translateY(0px);
+	}
+
+	.intro .intro__content--image {
+		margin: 0 auto 3rem;
+		max-width: 90%;
+	}
+
+	.intro__content--title {
+		font-size: 4rem;
+		margin-bottom: 2.5rem;
+	}
+
+	.intro .adv-list {
+		-webkit-box-pack: center;
+		-webkit-justify-content: center;
+		-ms-flex-pack: center;
+		justify-content: center;
+		margin-bottom: 4rem;
+	}
+
+	.intro__content--text {
+		text-align: center;
+	}
+
+
+	/* ---------- force ---------- */
+
+	.socials-media li .icon {
+		font-size: 2rem;
+		margin-right: 1.5rem;
+		min-height: 4rem;
+		min-width: 4rem;
+	}
+
+	.socials-media li .text {
+		font-size: 1.2rem;
+	}
+
+	.socials-media li .text .name {
+		font-size: 1.6rem;
+	}
+
+	.socials-media li .text span {
+		margin-bottom: 0.4rem;
+	}
+
+	.person__item .inner-wrapper {
+		max-width: 21rem;
+	}
+
+
+	/* ---------- team ---------- */
+
+	.team-partners .person__item .inner-wrapper {
+		max-width: 22rem;
+	}
+
+	.partners-list li {
+		width: 50%;
+	}
+
+
+
+	/* ---------- business-partnerships ---------- */
+
+	.business-partnerships .business-partnerships-slider .slide .slide-content .images-container {
+		padding-top: 60%;
+	}
+
+
+	/* ---------- paper ---------- */
+
+	.white-paper {
+		padding: 3rem 0 15rem;
+	}
+
+
+	/* ---------- roadmap ---------- */
+
+	.roadmap {
+		padding: 3rem 0 1rem;
+	}
+
+	.roadmap .section-title {
+		font-size: 4rem;
+		margin-bottom: 2.5rem;
+	}
+
+	.roadmap .left-side {
+		font-size: 2.2rem;
+		margin-bottom: 5rem;
+	}
+
+	.roadmap .event-item .head .icon {
+		margin-right: 3.2rem;
+		max-width: 5rem;
+	}
+
+	.roadmap .event-item .head .date {
+		font-size: 1.5rem;
+	}
+
+	.roadmap .event-item .body {
+		font-size: 2.2rem;
+		margin-left: 2rem;
+		padding-bottom: 3.5rem;
+		padding-left: 6.3rem;
+	}
+
+	.roadmap .event-item .body .event {
+		font-size: 3rem;
+		margin-bottom: 1.2rem;
+	}
+
+	.roadmap .event-item.not-done .head .icon {
+		margin-right: 4rem;
+		max-width: 4.5rem;
+	}
+
+	
+	
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 479px) {
+
+
+
+	/* ---------- header ---------- */
+
+	.main__header--logo {
+		font-size: 1.8rem;
+	}
+
+	.main__header--logo .logo-icon {
+		margin-right: 1rem;
+		max-width: 2rem;
+	}
+
+
+	/* ---------- intro ---------- */
+
+	.intro__content {
+		padding: 4rem 0;
+	}
+
+	.intro .intro__content--image {
+		max-width: 70%;
+		margin: 0 auto 1rem;
+	}
+
+	.intro__content--title {
+		margin-bottom: 1rem;
+	}
+
+	.intro .adv-list {
+		margin-bottom: 2.5rem;
+	}
+
+
+	/* ---------- chain ---------- */
+
+	.chain .chain__info--block.text-left .chain__info--block-image .position {
+		right: 0;
+		top: -3rem;
+	}
+
+	.chain .chain__info--block.text-right .chain__info--block-image .position {
+		left: 0;
+		top: -3rem;
+	}
+
+
+	/* ---------- force ---------- */
+
+	.socials-media li {
+		width: 50%;
+	}
+
+	.person__item {
+		width: 100%;
+	}
+
+	.person__item .inner-wrapper {
+		max-width: 25rem;
+	}
+
+	.person__item--thumb {
+		margin-bottom: 2.5rem;
+	}
+
+	.person__item .person-name {
+		font-size: 2.6rem;
+		margin-bottom: 1.3rem;
+	}
+
+	.person__item .person-position {
+		font-size: 1.6rem;
+	}
+
+	.person__item--thumb .back-inner {
+		padding: 0 10%;
+	}
+
+
+	/* ---------- team ---------- */
+
+	.team-partners .section-title {
+		font-size: 3.8rem;
+	}
+
+	.team-partners .person__item {
+		width: 100%;
+	}
+
+	.team-partners .person__item .inner-wrapper {
+		max-width: 25rem;
+	}
+
+	.partners-list li {
+		width: 100%;
+	}
+
+
+	/* ---------- business-partnerships ---------- */
+
+
+	.business-partnerships .business-partnerships-slider .slide .slide-content .images-container .front .front-inner {
+		padding: 0.7rem;
+	}
+
+	.business-partnerships .section-title {
+		font-size: 3.5rem;
+		margin-bottom: 2rem;
+	}
+
+	.business-partnerships .divider {
+		margin-bottom: 3rem;
+	}
+
+	.business-partnerships .business-partnerships-slider .slide .slide-content .images-container {
+		margin: 0 auto 2rem;
+	}
+
+	.business-partnerships {
+		padding: 3rem 0 8rem;
+	}
+
+
+	/* ---------- roadmap ---------- */
+
+	.roadmap .event-item .head .icon {
+		margin-right: 2rem;
+		max-width: 5rem;
+	}
+
+	.roadmap .event-item .head {
+		margin-bottom: 1.5rem;
+	}
+
+	.roadmap .event-item .body {
+		font-size: 2.2rem;
+		margin-left: 2rem;
+		padding-bottom: 2.5rem;
+		padding-left: 5rem;
+	}
+
+	.roadmap .event-item.not-done .head .icon {
+		margin-right: 2.8rem;
+		max-width: 4.2rem;
+	}
+	
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 369px) {
+
+	.intro .intro__content--image {
+		margin: 0 auto 1.5rem;
+	}
+
+	.business-partnerships .section-title {
+		font-size: 3rem;
+	}
+	
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 359px) {
+
+	.intro__content--title {
+		font-size: 3.4rem;
+		margin-bottom: 2rem;
+	}
+
+	.intro .adv-list {
+		margin-bottom: 3rem;
+	}
+
+	.chain .chain__info--block .text-title {
+		font-size: 3rem;
+	}
+
+	.white-paper .languages .language-box {
+		width: 7rem;
+	}
+
+	.team-partners .section-title {
+		font-size: 3.3rem;
+	}
+
+	.roadmap .section-title {
+		font-size: 3.6rem;
+	}
+
+	.main__footer .socials li:not(:last-child) {
+		margin-right: 2rem;
+	}
+
+}
